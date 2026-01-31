@@ -1,0 +1,5 @@
+{
+  "name": "BioSynth AI",
+  "description": "An advanced AI-powered drug discovery platform for virtual screening, toxicity assessment, and target interaction prediction using Google Gemini models.",
+  "requestFramePermissions": []
+}
